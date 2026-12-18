@@ -125,6 +125,7 @@ RUN \
 		swig \
 		tailscale \
 		uboot-tools \
+		uv \
 		v4l-utils \
 		vim-enhanced \
 		w3m \
